@@ -13,7 +13,9 @@ Geschäftsprozesse im eigenen Berufsumfeld beschreiben
 
 ## Wiki Navigation
 
-### [To Reference Guide](https://github.com/Campus-Castolo/M254/wiki/Reference-Guide)
+### [To Reference Guide - Goals](https://github.com/Campus-Castolo/M254/wiki/Reference-Guide)
+
+### [To Reference Guide - BPMN](https://github.com/Campus-Castolo/M254/wiki/BPMN-%E2%80%90-Reference-Guide)
 
 
 
