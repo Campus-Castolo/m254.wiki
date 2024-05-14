@@ -2,16 +2,26 @@
 
 ---
 
-## [BPMN - Gateways]()
+## Repository Navigation
 
-## [BPMN - Activities]()
+### [To Code](https://github.com/Campus-Castolo/M254/)
 
-## [BPMN - Pools & Lanes]()
+### [To Projects]()
 
-## [BPMN - Flows]()
+---
 
-## [BPMN - Events]()
+## Reference Guide Navigation
 
-## [BPMN - Data]()
+### [BPMN - Gateways]()
 
-## [BPMN - Conversations]()
+### [BPMN - Activities]()
+
+### [BPMN - Pools & Lanes]()
+
+### [BPMN - Flows]()
+
+### [BPMN - Events]()
+
+### [BPMN - Data]()
+
+### [BPMN - Conversations]()
